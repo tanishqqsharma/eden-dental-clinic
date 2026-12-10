@@ -1,0 +1,36 @@
+Drop JPG files here with these exact names. A missing file simply keeps the placeholder.
+Suggested size: 1200x800 (hero and doctors: 1000x1200). Search Unsplash or Pexels for the label.
+
+child-dentistry.jpg  <- Child Dentistry
+clinic-interiors.jpg  <- Clinic Interiors
+clinic-reception.jpg  <- Clinic reception
+complete-denture.jpg  <- Complete Denture
+dental-capping-and-crowns.jpg  <- Dental Capping and Crowns
+dental-care.jpg  <- Dental Care
+dental-equipment.jpg  <- Dental Equipment
+dental-implant-technology.jpg  <- Dental Implant Technology
+dental-implants.jpg  <- Dental Implants
+dental-instrument-sterilization.jpg  <- Dental Instrument Sterilization
+dental-instruments.jpg  <- Dental Instruments
+dental-professionals.jpg  <- Dental Professionals
+dental-team.jpg  <- Dental Team
+dental-treatment-chairs-and-equipment.jpg  <- Dental Treatment Chairs and Equipment
+digital-dental-x-ray.jpg  <- Digital Dental X-Ray
+digital-x-ray.jpg  <- Digital X-Ray
+doctor-1.jpg  <- Representative image of a dentist
+doctor-2.jpg  <- Representative image of a dentist
+fixed-and-removable-teeth.jpg  <- Fixed and Removable Teeth
+modern-dental-treatment-techniques.jpg  <- Modern Dental Treatment Techniques
+orthodontic-braces.jpg  <- Orthodontic Braces
+painless-tooth-removal.jpg  <- Painless Tooth Removal
+root-canal-treatment-rct.jpg  <- Root Canal Treatment (RCT)
+root-canal-treatment-technology.jpg  <- Root Canal Treatment Technology
+scaling-and-teeth-cleaning.jpg  <- Scaling and Teeth Cleaning
+smiling-patient.jpg  <- Smiling patient
+teeth-bleaching-and-whitening.jpg  <- Teeth Bleaching and Whitening
+teeth-cleaning.jpg  <- Teeth Cleaning
+tooth-colored-filling.jpg  <- Tooth-Colored Filling
+treatment-chair.jpg  <- Treatment Chair
+treatment-rooms.jpg  <- Treatment Rooms
+waiting-area.jpg  <- Waiting Area
+welcoming-dental-clinic-reception.jpg  <- Welcoming dental clinic reception
